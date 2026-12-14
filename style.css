@@ -1367,8 +1367,9 @@ em {
   background: linear-gradient(125deg, #4F6BFF, #22D3EE, #A855F7, #F0589B, #10D9A0, #4F6BFF);
   background-size: 300% 300%;
   animation: prismFlow 6s ease infinite;
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask-composite: exclude;
   opacity: 0.42;
   pointer-events: none;
