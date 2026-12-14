@@ -25,7 +25,7 @@
 
   <!-- Structured data for search engines -->
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Muhammed Bishr P","url":"https://mubishr.vercel.app/","email":"mailto:bishrpottikkallu@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Malappuram","addressCountry":"IN"},"sameAs":["https://linkedin.com/in/bishr-pottikkallu-832274372","https://www.instagram.com/bissh.r/"],"jobTitle":"Aspiring AI & IT Professional","knowsLanguage":["English","Arabic","Turkish","Urdu"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Muhammed Bishr P","url":"https://mubishr.vercel.app/","email":"mailto:bishrpottikkallu@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Malappuram","addressCountry":"IN"},"sameAs":["https://linkedin.com/in/bishr-pottikkallu-832274372","https://www.instagram.com/bissh.r/","https://github.com/bishr049-cpu"],"jobTitle":"Aspiring AI & IT Professional","knowsLanguage":["English","Arabic","Turkish","Urdu"]}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +49,9 @@
     <span id="cursorLabel" class="cursor-label"></span>
   </div>
   <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Top-edge Auto-Reveal Sensor for Header -->
+  <div id="navRevealZone" class="nav-reveal-zone" aria-hidden="true"></div>
 
   <!-- Header / Navigation -->
   <header class="nav" id="mainNav">
@@ -96,7 +99,51 @@
       <div class="actions">
             <a class="btn btn-gold" href="#education" data-cursor="JOURNEY">Explore Journey &darr;</a>
             <a class="btn btn-outline" href="#contact" data-cursor="TALK">Get In Touch</a>
-            <a class="btn btn-outline btn-resume" href="resume.pdf" download="Muhammed-Bishr-Resume.pdf" data-cursor="RESUME"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg> Download Resume</a>
+            <a class="btn btn-outline btn-resume" href="resume.pdf" download="Muhammed-Bishr-CV.pdf" data-cursor="CV"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg> Download CV</a>
+          </div>
+          <div class="hero-meta-row">
+            <div class="tech-stack-bar" aria-label="Technologies I work with">
+              <span class="tech-stack-label">Technologies I Work With</span>
+              <div class="tech-icons">
+                <div class="tech-icon" title="HTML5" data-tech="HTML5" data-cursor="HTML5">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#E44D26" d="M5.9 27.6L3.6 2h24.8l-2.3 25.6L16 30.4z"/><path fill="#F16529" d="M16 28.2l8.2-2.3 2-21.8H16z"/><path fill="#EBEBEB" d="M16 13.7h-4.1l-.3-3.2H16V7.3H8.3l.9 9.5H16zm0 8.2l-3.5-.9-.2-2.5H9.1l.4 5 6.5 1.8z"/><path fill="#FFF" d="M16 13.7v3.1h3.8l-.4 4-3.4.9v3.2l6.4-1.8.8-9.4zm0-6.4v3.2h7.4l.3-3.2z"/></svg>
+                </div>
+                <div class="tech-icon" title="CSS3" data-tech="CSS3" data-cursor="CSS3">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#1572B6" d="M5.9 27.6L3.6 2h24.8l-2.3 25.6L16 30.4z"/><path fill="#33A9DC" d="M16 28.2l8.2-2.3 2-21.8H16z"/><path fill="#FFF" d="M16 13.5h4.1l.3-3.1H16V7.3h7.7l-.9 9.4H16zm0 8.4l3.5-.9.3-2.6h3.1l-.5 5.1-6.4 1.8z"/><path fill="#EBEBEB" d="M16 13.5v3.2h-4l.3 3.4 3.7.9v3.2l-6.4-1.8-.6-6.9zm-7.5-6.2H16v3.1H8.8z"/></svg>
+                </div>
+                <div class="tech-icon" title="JavaScript" data-tech="JavaScript" data-cursor="JS">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="26" height="26" x="3" y="3" rx="4" fill="#F7DF1E"/><path fill="#111" d="M17.2 22.8c.5.9 1.2 1.6 2.5 1.6 1.1 0 1.8-.5 1.8-1.3 0-.9-.7-1.2-1.9-1.7l-.7-.3c-1.9-.8-3.1-1.8-3.1-3.9 0-1.9 1.5-3.4 3.8-3.4 1.6 0 2.8.6 3.6 2.1l-2 1.3c-.4-.8-.9-1.1-1.6-1.1-.7 0-1.2.5-1.2 1.1 0 .8.5 1.1 1.6 1.6l.7.3c2.2.9 3.5 1.9 3.5 4.1 0 2.4-1.9 3.7-4.4 3.7-2.4 0-4-1.1-4.8-2.7l2.3-1.3zm-8.4.2c.4.7.8 1.3 1.7 1.3.9 0 1.4-.3 1.4-1.7v-9h2.6v9.1c0 2.7-1.6 3.9-3.9 3.9-2.1 0-3.3-1.1-3.9-2.4l2.1-1.2z"/></svg>
+                </div>
+                <div class="tech-icon" title="TypeScript" data-tech="TypeScript" data-cursor="TS">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="26" height="26" x="3" y="3" rx="4" fill="#3178C6"/><path fill="#FFF" d="M10.5 16.5H7.2v-2.2h9.2v2.2h-3.3v9.2h-2.6v-9.2zm7.4 6.5c.6.5 1.5.9 2.5.9 1.1 0 1.7-.4 1.7-1.1 0-.7-.5-1-1.8-1.5l-.8-.3c-1.8-.7-2.8-1.6-2.8-3.4 0-1.9 1.5-3.2 3.8-3.2 1.4 0 2.5.4 3.4 1.1l-1.2 1.9c-.6-.4-1.4-.7-2.2-.7-.9 0-1.4.4-1.4 1 0 .6.4.9 1.6 1.4l.8.3c2 .8 3 1.7 3 3.5 0 2.1-1.6 3.5-4.1 3.5-1.6 0-3-.5-3.9-1.3l1.4-2.1z"/></svg>
+                </div>
+                <div class="tech-icon" title="React" data-tech="React" data-cursor="REACT">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.6" fill="#61DAFB"/><g fill="none" stroke="#61DAFB" stroke-width="1.6"><ellipse cx="16" cy="16" rx="12" ry="4.6"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(120 16 16)"/></g></svg>
+                </div>
+                <div class="tech-icon" title="Firebase" data-tech="Firebase" data-cursor="FIREBASE">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#FFA000" d="M6.8 23.6l3.3-18.8c.2-.9 1.4-1.1 1.9-.3l3.6 6.7-8.8 12.4z"/><path fill="#F57C00" d="M16 28.5l9.4-5.2-2.7-16.4c-.1-.8-1.1-1.1-1.7-.5L6.8 23.6l9.2 4.9z"/><path fill="#FFCA28" d="M6.8 23.6L16 14.5l4-3.8c.5-.5 1.3-.3 1.5.4l3.9 12.2-9.4 5.2-9.2-4.9z"/></svg>
+                </div>
+                <div class="tech-icon" title="Tailwind CSS" data-tech="Tailwind" data-cursor="TAILWIND">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#38BDF8" d="M16 8.5c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3zM9 16.9c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3z"/></svg>
+                </div>
+                <div class="tech-icon" title="Vite" data-tech="Vite" data-cursor="VITE">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#646CFF" d="M27.8 6.4L16.6 27.6c-.3.5-1 .5-1.3 0L4.2 6.4c-.3-.6.2-1.2.8-1.1l11 2c.2 0 .4 0 .6 0l10.4-2c.6-.1 1.1.5.8 1.1z"/><path fill="#FFEA83" d="M21.4 4.1l-7.8 1.5c-.2 0-.4.2-.4.5l-.5 8c0 .3.3.6.6.5l2.2-.5c.3-.1.6.2.5.5l-.6 3.2c-.1.4.3.7.7.5l1.4-.4c.4-.1.7.2.6.6l-1 5c-.1.4.4.7.7.3l6.6-10.3c.2-.3 0-.8-.4-.7l-2.3.4c-.3.1-.6-.2-.5-.5l1.5-5.6c.1-.4-.3-.7-.7-.6z"/></svg>
+                </div>
+                <div class="tech-icon" title="AI & Prompting" data-tech="AI" data-cursor="AI">
+                  <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#22D3EE"/></linearGradient></defs><path fill="url(#aiGrad)" d="M16 3l2.6 7.4L26 13l-7.4 2.6L16 23l-2.6-7.4L6 13l7.4-2.6L16 3zm8.5 16l1.3 3.7 3.7 1.3-3.7 1.3-1.3 3.7-1.3-3.7-3.7-1.3 3.7-1.3L24.5 19z"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="follow-me-bar" aria-label="Follow me">
+              <span class="tech-stack-label">Follow Me</span>
+              <div class="follow-icons">
+                <a class="follow-icon follow-gh" href="https://github.com/bishr049-cpu" target="_blank" rel="noopener noreferrer" title="GitHub" data-social="GitHub" data-cursor="GITHUB" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a class="follow-icon follow-li" href="https://linkedin.com/in/bishr-pottikkallu-832274372" target="_blank" rel="noopener noreferrer" title="LinkedIn" data-social="LinkedIn" data-cursor="LINKEDIN" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a class="follow-icon follow-ig" href="https://www.instagram.com/bissh.r/" target="_blank" rel="noopener noreferrer" title="Instagram" data-social="Instagram" data-cursor="INSTA" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="follow-icon follow-fb" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook" data-social="Facebook" data-cursor="FACEBOOK" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
           </div>
           <div class="proof-strip">
             <div class="proof-item">
@@ -104,12 +151,16 @@
               <span class="proof-lbl">Languages Active</span>
             </div>
             <div class="proof-item">
-              <span class="proof-val gold"><span class="count" data-count="4" data-suffix="×">0</span></span>
+              <span class="proof-val gold"><span class="count" data-count="5" data-suffix="×">0</span></span>
               <span class="proof-lbl">Speech 1st Prize</span>
             </div>
             <div class="proof-item">
               <span class="proof-val blue"><span class="count" data-count="100" data-suffix="%">0</span></span>
               <span class="proof-lbl">Curiosity & Growth</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-val cyan"><span class="count" data-count="3" data-suffix="+">0</span></span>
+              <span class="proof-lbl">Projects Completed</span>
             </div>
           </div>
         </div>
@@ -119,7 +170,7 @@
             <div class="orbit-ring-1" aria-hidden="true"></div>
             <div class="orbit-ring-2" aria-hidden="true"></div>
             <div class="photo card-tilt" data-cursor="BISHR">
-              <img src="hero.png" alt="Muhammed Bishr" id="heroImg">
+              <img src="hero.png" alt="Muhammed Bishr" id="heroImg" onerror="this.style.opacity='0'">
             </div>
             <div class="badge-3d badge-top" data-cursor="DEGREE">
               <i class="fa-solid fa-graduation-cap"></i>
@@ -166,7 +217,7 @@
               <span class="qnum">03</span>
               <div class="q-icon"><i class="fa-solid fa-microchip"></i></div>
               <h3>Digital & AI Skills</h3>
-              <p>AI Video creation, Tally Essential, MS Office & web basics.</p>
+              <p>React, TypeScript, Firebase, PWA, AI Video creation, Tally Essential & MS Office.</p>
             </div>
             <div class="quality card-tilt reveal delay" data-cursor="EXPLORE">
               <span class="qnum">04</span>
@@ -280,43 +331,105 @@
         </div>
         <div class="skillgrid">
           <div class="skillcard card-tilt reveal" data-cursor="SKILLS">
-            <div class="skilltop">
-              <h3>Communication & Languages</h3>
+            <div class="s-head">
+              <div class="p-icon p-icon-cyan" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
               <span class="badge">Bilingual & Speech</span>
             </div>
+            <h3>Communication &amp; Languages</h3>
             <p>Practical oratory and translation, paired with four languages at various progressive benchmarks.</p>
-            <div class="chips">
-              <span>Public Speaking (95%)</span>
-              <span>English Rhetoric (85%)</span>
-              <span>Arabic Translation (80%)</span>
-              <span>Turkish A2/B1 (75%)</span>
-              <span>Urdu LSRW (70%)</span>
+            <div class="skill-bars">
+              <div class="sbar">
+                <div class="sbar-top"><span><i class="fa-solid fa-microphone-lines chip-ico ico-cyan"></i>Public Speaking</span><b>95%</b></div>
+                <div class="sbar-track"><i style="--w:95%"></i></div>
+              </div>
+              <div class="sbar">
+                <div class="sbar-top"><span><i class="fa-solid fa-feather-pointed chip-ico ico-blue"></i>English Rhetoric</span><b>85%</b></div>
+                <div class="sbar-track"><i style="--w:85%"></i></div>
+              </div>
+              <div class="sbar">
+                <div class="sbar-top"><span><i class="fa-solid fa-language chip-ico ico-indigo"></i>Arabic Translation</span><b>80%</b></div>
+                <div class="sbar-track"><i style="--w:80%"></i></div>
+              </div>
+              <div class="sbar">
+                <div class="sbar-top"><span><svg viewBox="0 0 24 16" class="chip-flag" aria-hidden="true"><rect width="24" height="16" rx="2.5" fill="#E30A17"/><circle cx="9.3" cy="8" r="3.6" fill="#fff"/><circle cx="10.3" cy="8" r="2.9" fill="#E30A17"/><polygon fill="#fff" points="12.7,8 13.8,7.6 13.8,6.5 14.5,7.4 15.6,7.1 14.9,8 15.6,8.9 14.5,8.6 13.8,9.5 13.8,8.4"/></svg>Turkish A2/B1</span><b>75%</b></div>
+                <div class="sbar-track"><i style="--w:75%"></i></div>
+              </div>
+              <div class="sbar">
+                <div class="sbar-top"><span><i class="fa-solid fa-book-open-reader chip-ico ico-teal"></i>Urdu LSRW</span><b>70%</b></div>
+                <div class="sbar-track"><i style="--w:70%"></i></div>
+              </div>
             </div>
           </div>
+
           <div class="skillcard card-tilt reveal delay" data-cursor="SKILLS">
-            <div class="skilltop">
-              <h3>Productivity & Operations</h3>
+            <div class="s-head">
+              <div class="p-icon p-icon-teal" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></div>
               <span class="badge badge-gold">Practical & Certified</span>
             </div>
+            <h3>Productivity &amp; Operations</h3>
             <p>Certified operational accounting and rapid document handling with high typing accuracy.</p>
             <div class="chips">
-              <span>Data Entry & Typing</span>
-              <span>Tally Essential</span>
-              <span>Manual Accounting</span>
-              <span>MS Office Suite</span>
+              <span><i class="fa-solid fa-keyboard chip-ico ico-cyan"></i>Data Entry & Typing</span>
+              <span><i class="fa-solid fa-calculator chip-ico ico-gold"></i>Tally Essential</span>
+              <span><i class="fa-solid fa-file-invoice-dollar chip-ico ico-teal"></i>Manual Accounting</span>
+              <span><i class="fa-brands fa-microsoft chip-ico ico-blue"></i>MS Office Suite</span>
             </div>
           </div>
+
           <div class="skillcard card-tilt reveal" data-cursor="SKILLS">
-            <div class="skilltop">
-              <h3>Creative & AI Technologies</h3>
-              <span class="badge">Frontier</span>
+            <div class="s-head">
+              <div class="p-icon p-icon-indigo" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+              <span class="badge">Full-Stack</span>
             </div>
-            <p>Hands-on experimentation with text-to-video, prompt engineering, and digital workflows.</p>
+            <h3>Full-Stack Web &amp; AI Technologies</h3>
+            <p>End-to-end production apps, PWA architecture, strict Firestore security rules, and generative workflows.</p>
             <div class="chips">
-              <span>AI Video Generation</span>
-              <span>Prompt Design</span>
-              <span>HTML & CSS Basics</span>
-              <span>Photoshop Basics</span>
+              <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><circle cx="16" cy="16" r="2.6" fill="#61DAFB"/><g fill="none" stroke="#61DAFB" stroke-width="1.8"><ellipse cx="16" cy="16" rx="12" ry="4.6"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(120 16 16)"/></g></svg>React & TypeScript</span>
+              <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><path fill="#FFA000" d="M6.8 23.6l3.3-18.8c.2-.9 1.4-1.1 1.9-.3l3.6 6.7-8.8 12.4z"/><path fill="#F57C00" d="M16 28.5l9.4-5.2-2.7-16.4c-.1-.8-1.1-1.1-1.7-.5L6.8 23.6l9.2 4.9z"/><path fill="#FFCA28" d="M6.8 23.6L16 14.5l4-3.8c.5-.5 1.3-.3 1.5.4l3.9 12.2-9.4 5.2-9.2-4.9z"/></svg>Firebase & Firestore</span>
+              <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><path fill="#38BDF8" d="M16 8.5c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3zM9 16.9c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3z"/></svg>Tailwind CSS & Vite</span>
+              <span><i class="fa-solid fa-shield-halved chip-ico ico-teal"></i>PWA & Security Rules</span>
+              <span><i class="fa-solid fa-terminal chip-ico ico-indigo"></i>Prompt Engineering</span>
+              <span><i class="fa-solid fa-film chip-ico ico-pink"></i>AI Video Generation</span>
+            </div>
+          </div>
+
+          <div class="skillcard skillcard-ai card-tilt reveal delay" data-cursor="AI TOOLS">
+            <div class="s-head">
+              <div class="p-icon p-icon-pink" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <span class="badge badge-gold">AI Toolchain &amp; Vibe Coding</span>
+            </div>
+            <h3>AI Platforms &amp; Intelligent Workflows</h3>
+            <p>Rapidly prototyping, engineering, and shipping full-stack digital products with frontier AI coding and creative ecosystems.</p>
+            <div class="ai-tools-grid">
+              <div class="ai-tool-tile card-tilt" data-cursor="AI STUDIO">
+                <div class="ai-tool-ico ai-ico-studio" aria-hidden="true">
+                  <svg viewBox="0 0 32 32"><defs><linearGradient id="gStudio" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4285F4"/><stop offset="50%" stop-color="#9B72CB"/><stop offset="100%" stop-color="#22D3EE"/></linearGradient></defs><path fill="url(#gStudio)" d="M16 2.5c.6 7.1 6.4 12.9 13.5 13.5-7.1.6-12.9 6.4-13.5 13.5C15.4 22.4 9.6 16.6 2.5 16c7.1-.6 12.9-6.4 13.5-13.5z"/></svg>
+                </div>
+                <div>
+                  <strong>Google AI Studio</strong>
+                  <small>Prototyping, Gemini prompts &amp; full-stack app generation</small>
+                </div>
+              </div>
+
+              <div class="ai-tool-tile card-tilt" data-cursor="CLAUDE AI">
+                <div class="ai-tool-ico ai-ico-claude" aria-hidden="true">
+                  <svg viewBox="0 0 32 32"><g fill="#D97757"><rect x="14.7" y="3" width="2.6" height="26" rx="1.3"/><rect x="14.7" y="3" width="2.6" height="26" rx="1.3" transform="rotate(45 16 16)"/><rect x="14.7" y="3" width="2.6" height="26" rx="1.3" transform="rotate(90 16 16)"/><rect x="14.7" y="3" width="2.6" height="26" rx="1.3" transform="rotate(135 16 16)"/></g><circle cx="16" cy="16" r="3.8" fill="#18121E"/><circle cx="16" cy="16" r="2.1" fill="#D97757"/></svg>
+                </div>
+                <div>
+                  <strong>Claude AI</strong>
+                  <small>Structured reasoning, code architecture &amp; editorial synthesis</small>
+                </div>
+              </div>
+
+              <div class="ai-tool-tile card-tilt" data-cursor="ANTIGRAVITY">
+                <div class="ai-tool-ico ai-ico-anti" aria-hidden="true">
+                  <svg viewBox="0 0 32 32"><defs><linearGradient id="gAnti" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6366F1"/><stop offset="100%" stop-color="#22D3EE"/></linearGradient></defs><ellipse cx="16" cy="17" rx="12" ry="4.5" fill="none" stroke="rgba(34,211,238,0.55)" stroke-width="1.6" transform="rotate(-22 16 17)"/><path fill="url(#gAnti)" d="M16 4L7.5 25.5h4.2l1.8-4.8h5l1.8 4.8h4.2L16 4zm-1.4 13.3L16 13.2l1.4 4.1h-2.8z"/></svg>
+                </div>
+                <div>
+                  <strong>Antigravity</strong>
+                  <small>Agentic coding IDE, multi-file engineering &amp; rapid deployment</small>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -331,46 +444,136 @@
           <h2>Learning through<br><em>rigorous doing.</em></h2>
         </div>
         <div class="projects-bento">
-          <div class="project-card featured card-tilt reveal" data-cursor="VIEW AI">
-            <div class="p-num">01</div>
+          <div class="project-card featured card-tilt reveal" data-cursor="VIEW SUFFA">
+            <div class="p-top">
+              <div class="p-num">01</div>
+              <div class="p-icon p-icon-cyan" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Full-Stack Web App · Firebase PWA</span>
+              <h3>SUFFA</h3>
+              <p>Built and deployed a full-stack Progressive Web App serving 112+ students and 8 class unions with 6-role RBAC, strict Firestore Security Rules, live championship standings, digital hall tickets with A4 print, Suffa Times PDF library, and a 2-way UPI/Cash subscription & financial ledger.</p>
+              <div class="chips">
+                <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><circle cx="16" cy="16" r="2.6" fill="#61DAFB"/><g fill="none" stroke="#61DAFB" stroke-width="1.8"><ellipse cx="16" cy="16" rx="12" ry="4.6"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="12" ry="4.6" transform="rotate(120 16 16)"/></g></svg>React 19</span>
+                <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><rect width="26" height="26" x="3" y="3" rx="4" fill="#3178C6"/><path fill="#FFF" d="M10.5 16.5H7.2v-2.2h9.2v2.2h-3.3v9.2h-2.6v-9.2zm7.4 6.5c.6.5 1.5.9 2.5.9 1.1 0 1.7-.4 1.7-1.1 0-.7-.5-1-1.8-1.5l-.8-.3c-1.8-.7-2.8-1.6-2.8-3.4 0-1.9 1.5-3.2 3.8-3.2 1.4 0 2.5.4 3.4 1.1l-1.2 1.9c-.6-.4-1.4-.7-2.2-.7-.9 0-1.4.4-1.4 1 0 .6.4.9 1.6 1.4l.8.3c2 .8 3 1.7 3 3.5 0 2.1-1.6 3.5-4.1 3.5-1.6 0-3-.5-3.9-1.3l1.4-2.1z"/></svg>TypeScript</span>
+                <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><path fill="#FFA000" d="M6.8 23.6l3.3-18.8c.2-.9 1.4-1.1 1.9-.3l3.6 6.7-8.8 12.4z"/><path fill="#F57C00" d="M16 28.5l9.4-5.2-2.7-16.4c-.1-.8-1.1-1.1-1.7-.5L6.8 23.6l9.2 4.9z"/><path fill="#FFCA28" d="M6.8 23.6L16 14.5l4-3.8c.5-.5 1.3-.3 1.5.4l3.9 12.2-9.4 5.2-9.2-4.9z"/></svg>Firebase Auth & Firestore</span>
+                <span><svg viewBox="0 0 32 32" class="chip-svg" aria-hidden="true"><path fill="#38BDF8" d="M16 8.5c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3zM9 16.9c-3.7 0-6 1.9-7 5.6 1.4-1.9 3-2.6 4.9-2.1 1.1.3 1.8 1 2.7 1.9 1.4 1.4 3 3 6.4 3 3.7 0 6-1.9 7-5.6-1.4 1.9-3 2.6-4.9 2.1-1.1-.3-1.8-1-2.7-1.9-1.4-1.4-3-3-6.4-3z"/></svg>Tailwind CSS</span>
+                <span><i class="fa-solid fa-mobile-screen-button chip-ico ico-cyan"></i>PWA</span>
+                <span><i class="fa-solid fa-shield-halved chip-ico ico-teal"></i>RBAC Security</span>
+              </div>
+              <a href="https://suffa-project-1d843.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" style="margin-top:16px;align-self:flex-start;">View Live Portal ↗</a>
+            </div>
+          </div>
+
+          <div class="project-card card-tilt reveal delay" data-cursor="PORTFOLIO">
+            <div class="p-top">
+              <div class="p-num">02</div>
+              <div class="p-icon p-icon-indigo" aria-hidden="true"><i class="fa-solid fa-cubes"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Web Design & Interactive 3D</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>Designed and built an interactive 3D personal portfolio featuring a kinetic orbital canvas, multi-mode custom cursor, tilt physics, multilingual voice synthesis, and a live credential inspector.</p>
+              <div class="chips">
+                <span><i class="fa-brands fa-html5 chip-ico ico-orange"></i>HTML5</span>
+                <span><i class="fa-brands fa-css3-alt chip-ico ico-blue"></i>CSS3</span>
+                <span><i class="fa-brands fa-js chip-ico ico-gold"></i>JavaScript</span>
+                <span><i class="fa-solid fa-cube chip-ico ico-indigo"></i>3D Tilt & Canvas</span>
+              </div>
+              <a href="https://mubishr.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="margin-top:16px;align-self:flex-start;">View Live Site ↗</a>
+            </div>
+          </div>
+
+          <div class="project-card card-tilt reveal" data-cursor="VIEW AI">
+            <div class="p-top">
+              <div class="p-num">03</div>
+              <div class="p-icon p-icon-pink" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            </div>
             <div class="p-info">
               <span class="p-badge">Creative AI & Video</span>
               <h3>AI-Generated Video & Media Production</h3>
               <p>An innovative experimental project exploring prompt engineering, neural motion coherence, and generative video pipelines to streamline modern digital narratives.</p>
               <div class="chips">
-                <span>AI Video Models</span><span>Prompt Architecture</span><span>Motion Synthesis</span>
+                <span><i class="fa-solid fa-film chip-ico ico-pink"></i>AI Video Models</span>
+                <span><i class="fa-solid fa-terminal chip-ico ico-indigo"></i>Prompt Architecture</span>
+                <span><i class="fa-solid fa-wand-magic-sparkles chip-ico ico-cyan"></i>Motion Synthesis</span>
               </div>
             </div>
           </div>
-          <div class="project-card card-tilt reveal" data-cursor="INSPECT">
-            <div class="p-num">02</div>
-            <span class="p-badge">Academic</span>
-            <h3>Undergraduate Research Portfolio</h3>
-            <p>Academic dissertations, presentations, and rhetorical analyses developed during BA English studies.</p>
-          </div>
+
           <div class="project-card card-tilt reveal delay" data-cursor="INSPECT">
-            <div class="p-num">03</div>
-            <span class="p-badge">Islamic Hermeneutics</span>
-            <h3>Risala Scholarly Research</h3>
-            <p>Classical treatise manuscript and source validation conducted as part of postgraduate Islamic studies.</p>
+            <div class="p-top">
+              <div class="p-num">04</div>
+              <div class="p-icon p-icon-blue" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Academic</span>
+              <h3>Undergraduate Research Portfolio</h3>
+              <p>Academic dissertations, presentations, and rhetorical analyses developed during BA English studies.</p>
+              <div class="chips">
+                <span>Literary Critique</span><span>Rhetoric</span><span>Dissertations</span>
+              </div>
+            </div>
           </div>
+
           <div class="project-card card-tilt reveal" data-cursor="INSPECT">
-            <div class="p-num">04</div>
-            <span class="p-badge">Linguistics</span>
-            <h3>English ↔ Turkish Translation</h3>
-            <p>Contrastive syntactic exercises and bilingual vocabulary mapping developed with native Turkish mentorship.</p>
+            <div class="p-top">
+              <div class="p-num">05</div>
+              <div class="p-icon p-icon-teal" aria-hidden="true"><i class="fa-solid fa-scroll"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Islamic Hermeneutics</span>
+              <h3>Risala Scholarly Research</h3>
+              <p>Classical treatise manuscript and source validation conducted as part of postgraduate Islamic studies.</p>
+              <div class="chips">
+                <span>Manuscript Study</span><span>Arabic Sources</span><span>Tasavvuf</span>
+              </div>
+            </div>
           </div>
+
           <div class="project-card card-tilt reveal delay" data-cursor="INSPECT">
-            <div class="p-num">05</div>
-            <span class="p-badge">Leadership</span>
-            <h3>LSRW WhatsApp Study Initiative</h3>
-            <p>Daily collaborative peer network for students practicing English, Arabic, and Urdu.</p>
+            <div class="p-top">
+              <div class="p-num">06</div>
+              <div class="p-icon p-icon-cyan" aria-hidden="true"><i class="fa-solid fa-language"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Linguistics</span>
+              <h3>English ↔ Turkish Translation</h3>
+              <p>Contrastive syntactic exercises and bilingual vocabulary mapping developed with native Turkish mentorship.</p>
+              <div class="chips">
+                <span>English ↔ Turkish</span><span>Syntax Mapping</span><span>Bilingual Lexicon</span>
+              </div>
+            </div>
           </div>
+
           <div class="project-card card-tilt reveal" data-cursor="INSPECT">
-            <div class="p-num">06</div>
-            <span class="p-badge">Practical</span>
-            <h3>Financial & Data Operations</h3>
-            <p>High-accuracy data entry, verified ledger reconciliation, and fast keyboard output benchmarks.</p>
+            <div class="p-top">
+              <div class="p-num">07</div>
+              <div class="p-icon p-icon-indigo" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Leadership</span>
+              <h3>LSRW WhatsApp Study Initiative</h3>
+              <p>Daily collaborative peer network for students practicing English, Arabic, and Urdu.</p>
+              <div class="chips">
+                <span>LSRW Method</span><span>Peer Circle</span><span>3 Languages</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card card-tilt reveal delay" data-cursor="INSPECT">
+            <div class="p-top">
+              <div class="p-num">08</div>
+              <div class="p-icon p-icon-teal" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></div>
+            </div>
+            <div class="p-info">
+              <span class="p-badge">Practical</span>
+              <h3>Financial & Data Operations</h3>
+              <p>High-accuracy data entry, verified ledger reconciliation, and fast keyboard output benchmarks.</p>
+              <div class="chips">
+                <span>Tally Essential</span><span>Ledger Audit</span><span>Data Accuracy</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -391,28 +594,28 @@
 
       <div class="galleryviewport" id="galleryViewport">
         <div class="gallerytrack" id="galleryTrack">
-          <div class="galleryitem card-tilt" data-cursor="VIEW">
-            <img src="gallery-reflection.png" alt="Academic Reflection">
+          <div class="galleryitem card-tilt" role="button" tabindex="0" data-cursor="VIEW">
+            <img src="gallery-reflection.png" alt="Academic Reflection" onerror="this.style.opacity='0'">
             <div class="gal-info">
               <h4>Academic & Linguistic Reflection</h4>
               <small>Fath-hul Fathah Islamic College</small>
             </div>
           </div>
-          <div class="galleryitem card-tilt" data-cursor="VIEW">
+          <div class="galleryitem card-tilt" role="button" tabindex="0" data-cursor="VIEW">
             <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80" alt="Technology and AI Setup">
             <div class="gal-info">
               <h4>Technology & AI Workspace</h4>
               <small>Digital Innovation</small>
             </div>
           </div>
-          <div class="galleryitem card-tilt" data-cursor="VIEW">
-            <img src="photo2.jpg" alt="Muhammed Bishr, seated portrait with headscarf">
+          <div class="galleryitem card-tilt" role="button" tabindex="0" data-cursor="VIEW">
+            <img src="photo2.jpg" alt="Muhammed Bishr, seated portrait with headscarf" onerror="this.style.opacity='0'">
             <div class="gal-info">
               <h4>Muhammed Bishr P</h4>
               <small>BA English Graduate</small>
             </div>
           </div>
-          <div class="galleryitem card-tilt" data-cursor="VIEW">
+          <div class="galleryitem card-tilt" role="button" tabindex="0" data-cursor="VIEW">
             <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=80" alt="Generative Media AI Project">
             <div class="gal-info">
               <h4>AI Generative Storytelling</h4>
@@ -432,22 +635,35 @@
         </div>
         <div class="achievements">
           <div class="achievement card-tilt reveal" data-cursor="HONOR">
-            <span class="aicon">🏆</span>
+            <div class="aicon aicon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            </div>
             <h3>1st Place — Arabic Speech (4×)</h3>
             <p>Four-time champion in college-level Arabic public speaking competitions.</p>
           </div>
           <div class="achievement card-tilt reveal delay" data-cursor="HONOR">
-            <span class="aicon">🏅</span>
+            <div class="aicon aicon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
             <h3>Class Rank Holder</h3>
             <p>Maintained top decile academic performance across examinations.</p>
           </div>
           <div class="achievement card-tilt reveal" data-cursor="HONOR">
-            <span class="aicon">🎭</span>
+            <div class="aicon aicon-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/><path d="m15 5 3 3"/></svg>
+            </div>
             <h3>College Arts Festival</h3>
             <p>Honored with distinctions in intercollegiate literary and debate activities.</p>
           </div>
           <div class="achievement card-tilt reveal delay" data-cursor="HONOR">
-            <span class="aicon">🇹🇷</span>
+            <div class="aicon aicon-tr" aria-label="Flag of Türkiye">
+              <svg viewBox="0 0 36 24" class="flag-svg" aria-hidden="true">
+                <rect width="36" height="24" rx="4" fill="#E30A17"/>
+                <circle cx="14" cy="12" r="5.4" fill="#FFFFFF"/>
+                <circle cx="15.5" cy="12" r="4.3" fill="#E30A17"/>
+                <polygon fill="#FFFFFF" points="19.1,12 20.73,11.44 20.76,9.72 21.79,11.1 23.44,10.59 22.45,12 23.44,13.41 21.79,12.9 20.76,14.28 20.73,12.56"/>
+              </svg>
+            </div>
             <h3>Turkish B1 Attainment</h3>
             <p>Certified Turkish study completed with native instructor from Türkiye.</p>
           </div>
@@ -566,6 +782,10 @@
               <span><i class="fa-brands fa-instagram"></i> Instagram</span>
               <a href="https://www.instagram.com/bissh.r/" target="_blank" rel="noopener">@bissh.r &nearr;</a>
             </div>
+            <div class="c-item card-tilt" data-cursor="GITHUB">
+              <span><i class="fa-brands fa-github"></i> GitHub</span>
+              <a href="https://github.com/bishr049-cpu" target="_blank" rel="noopener">bishr049-cpu &nearr;</a>
+            </div>
           </div>
         </div>
 
@@ -605,6 +825,33 @@
     </div>
   </div>
 
+  <!-- Full-Screen Gallery Lightbox Modal -->
+  <div id="galleryLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span class="lightbox-count" id="lightboxCount">01 / 04</span>
+        <div>
+          <h3 id="lightboxTitle">Photo Title</h3>
+          <small id="lightboxSub">Subtitle</small>
+        </div>
+      </div>
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close full-screen preview" data-cursor="CLOSE">&times;</button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button type="button" id="lightboxPrev" class="lightbox-nav lightbox-prev" aria-label="Previous photo" data-cursor="PREV"><i class="fa-solid fa-chevron-left"></i></button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <div id="lightboxFallback" class="lightbox-fallback" hidden>
+          <i class="fa-regular fa-image"></i>
+          <strong id="lightboxFallbackTitle">Local Image Preview</strong>
+          <small>Add this image file to your project folder to display it here.</small>
+        </div>
+      </figure>
+      <button type="button" id="lightboxNext" class="lightbox-nav lightbox-next" aria-label="Next photo" data-cursor="NEXT"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+
   <footer>
     <div class="wrap foot">
       <div>
@@ -616,6 +863,7 @@
         <a href="tel:+918848160877"><i class="fa-solid fa-phone"></i> Phone</a>
         <a href="https://linkedin.com/in/bishr-pottikkallu-832274372" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
         <a href="https://www.instagram.com/bissh.r/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://github.com/bishr049-cpu" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
         <a href="https://wa.me/918848160877" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
         <!-- Floating WhatsApp Button -->
         
